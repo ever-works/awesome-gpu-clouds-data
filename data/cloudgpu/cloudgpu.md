@@ -1,6 +1,6 @@
 ## Overview
 
-CloudGPU provides on-demand GPU rentals (per-minute billing, 1-minute minimum, stops when destroyed) and an OpenAI-compatible model API (`https://cloudgpu.app/v1`) from one prepaid balance.
+CloudGPU provides on-demand GPU rentals (billed by the minute or by the started hour, depending on the offer) and an OpenAI-compatible model API (`https://cloudgpu.app/v1`) from one prepaid balance.
 
 ## GPU Options
 
@@ -19,7 +19,7 @@ Live GPU availability is published on <https://cloudgpu.app/deploy>.
 
 ## Pricing Model
 
-Paid prepaid balance (card or USDT). Per-minute billing (1-minute minimum, stops when destroyed). Current rates: <https://cloudgpu.app/pricing>.
+Paid prepaid balance (card or USDT). Some offers bill by the minute and refund unused minutes when the instance is destroyed; others charge each started hour. The quote shows the billing rule and minimum charge. Current rates: <https://cloudgpu.app/pricing>.
 
 ## Links
 
