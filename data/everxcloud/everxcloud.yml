@@ -1,0 +1,12 @@
+name: "EverXCloud"
+description: "GPU marketplace that rents NVIDIA GPUs such as the B300 and RTX PRO 6000 by the hour from a prepaid USD balance. Capacity comes from independent suppliers, with a Premium tier on its own machines and partner data centers."
+source_url: "https://everxcloud.ai/en"
+featured: false
+category: "GPU Marketplaces"
+tags:
+  - "paid"
+  - "marketplace"
+  - "cloud-gpu"
+icon_url: "https://icons.duckduckgo.com/ip3/everxcloud.ai.ico"
+markdown: "## Overview\n\nEverXCloud is a marketplace for renting NVIDIA GPUs by the hour, over SSH or from the browser. Marketplace capacity comes from independent suppliers, and the Premium tier runs on EverXCloud machines and partner data centers. EverXCloud Inc., a Delaware corporation, is the seller on every rental.\n\n## Pricing\n\nPaid from a prepaid USD balance, with no subscription. New customers get $5 of promotional credit once after a card check, valid for 14 days. Current prices are published at <https://everxcloud.ai/pricing.json>.\n\n## Links\n\n- Website: <https://everxcloud.ai/en>\n"
+updated_at: "2026-12-22 11:50"
