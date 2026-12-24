@@ -1,0 +1,12 @@
+name: "Enverge"
+description: "Self-serve GPU cloud renting NVIDIA DGX Spark, RTX Pro 6000 and Mac Studio M5 Ultra machines over SSH, billed by the minute. Runs on surplus renewable energy. Pricing is paid."
+source_url: "https://enverge.ai/"
+category: "Specialized GPU Clouds"
+tags:
+  - "paid"
+  - "api"
+  - "cloud-gpu"
+  - "renewable-energy"
+icon_url: "https://icons.duckduckgo.com/ip3/enverge.ai.ico"
+markdown: "## Pricing\n\nOn-demand, billed by the minute, no commitment. NVIDIA DGX Spark from $0.85/hr (4x DGX Spark cluster with 512 GB unified memory at $4.50/hr), NVIDIA RTX Pro 6000 (96 GB) at $1.95/hr, Mac Studio M5 Ultra (256 GB) at $2.50/hr. H200 and B300 on request.\n\n## Links\n\n- Website: <https://enverge.ai/>\n- Pricing: <https://enverge.ai/gpu-pricing>\n- Docs: <https://enverge.ai/docs/overview>\n- MCP server: <https://github.com/Enverge-Labs/enverge-mcp>\n"
+updated_at: "2026-12-24 20:00"
