@@ -1,0 +1,29 @@
+name: GPYou
+description: Compare GPU stock and hourly prices across clouds by model and region, then rent a GPU through the web console or CLI. Public HTTP and MCP tools expose the inventory without an account.
+source_url: https://gpyou.ai/gpus
+category: GPU Marketplaces
+tags:
+  - paid
+  - api
+  - cloud-gpu
+  - marketplace
+featured: false
+markdown: |
+  ## Overview
+
+  GPYou lets developers compare available GPUs across cloud providers and rent a GPU from a prepaid balance. The inventory shows hourly prices, GPU memory and region.
+
+  ## GPU selection
+
+  - Filter by GPU model and region to see available machines.
+  - Check stock and hourly rates without signing in through the public HTTP API or MCP server.
+  - Use the web console or command-line client to launch a GPU container. Rentals require an account and credit.
+
+  ## Links
+
+  - [GPU inventory and pricing](https://gpyou.ai/gpus)
+  - [CLI and HTTP API](https://gpyou.ai/docs)
+  - [MCP tools](https://gpyou.ai/mcp)
+brand: GPYou
+images: []
+updated_at: 2026-12-27 14:49
